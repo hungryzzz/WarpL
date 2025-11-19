@@ -1,0 +1,16 @@
+push
+mov
+mov
+mov
+movq
+mov
+nopl
+cmp
+lea
+jne
+cmp
+lea
+jne
+call
+call
+nopl

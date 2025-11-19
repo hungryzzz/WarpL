@@ -1,0 +1,236 @@
+--- bad_Runtime
++++ good_Runtime
+@@ -1,154 +1,216 @@
+ push
+ mov
+ mov
+ mov
+ add
+ cmp
+ ja
+ sub
+ mov
+ mov
+ mov
+ mov
+ mov
+ xor
+ mov
+ mov
+ mov
+ mov
+ mov
+ mov
+ mov
+ mov
+ mov
+ xor
+ test
+ jne
+ mov
+ and
+ cmp
+ jne
+ mov
+ test
+ je
+ mov
+ mov
+ sub
+ mov
+ and
+-mov
+ and
+ test
+ je
+ mov
+ jmp
+ mov
+ and
+ mov
+ add
+ lea
+ test
+ je
+ mov
+ mov
+-mov
+ jmp
+ mov
+-mov
+ movsbq
+ xor
+ test
+ xor
+ mov
+-mov
+ add
+ test
+ jne
+ mov
+ mov
+ xor
+ test
+ je
+ mov
+ jmp
+ mov
+ and
+ mov
+ mov
+ xor
+ mov
+ movl
+ mov
+-mov
+ add
+ mov
+ and
+ test
+-setne
++rex
+ movzbl
+ mov
+ and
+-mov
+ lea
+ test
+ je
+ mov
+ mov
+ mov
+ mov
+-mov
+-mov
+-mov
+-mov
+ jmp
+ mov
+ mov
+ movl
+ movl
+ movl
+ movl
+ movl
++mov
++jmp
++mov
++add
++mov
++and
++lea
++xor
+ test
+ jne
+ mov
++and
++cmp
++jne
+ mov
+ test
+ je
+ mov
+ mov
++sub
+ mov
++and
++and
++test
++je
+ mov
++jmp
+ mov
++and
+ mov
++add
++lea
++test
++je
+ mov
+ mov
+ jmp
+ mov
++movsbq
++xor
++test
++xor
+ mov
+-movl
++add
++test
++jne
+ mov
+ mov
++xor
++test
++je
+ mov
++jmp
+ mov
++and
++mov
++mov
++xor
++mov
++movl
+ mov
+ add
+ mov
+-pop
+-ret
++and
++test
++rex
++movzbl
+ mov
++and
++lea
++test
++je
+ mov
+ mov
+ mov
+ mov
++jmp
+ mov
+ mov
+-add
++movl
++movl
++movl
++movl
++movl
++mov
++test
++jne
++mov
++test
++je
+ mov
+-and
+-lea
+ mov
+ mov
+ mov
+ jmp
++mov
++mov
++movl
++mov
++mov
++mov
++mov
++mov
++add
++mov
++pop
++ret
++mov
++add
++mov
++and
++lea
++jmp
++ud2
+ ud2
+ ud2

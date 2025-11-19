@@ -1,0 +1,15 @@
+push
+mov
+xor
+mov
+cmp
+jne
+mov
+movl
+mov
+pop
+retq
+lea
+mov
+mov
+jmpq

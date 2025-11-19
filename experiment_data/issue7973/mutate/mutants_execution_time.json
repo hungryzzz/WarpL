@@ -1,0 +1,681 @@
+[
+  {
+    "filename": "case.wasm",
+    "status": "Runable",
+    "ratio": 10.01811926452109,
+    "wasmtime_time": 6270046.846069336,
+    "wasmedge_time": 625870.6530151367
+  },
+  {
+    "filename": "mutant-43.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-43.wasm",
+    "status": "Runable",
+    "ratio": 9.826921547854399,
+    "wasmtime_time": 6239833.688049316,
+    "wasmedge_time": 634973.3899536133
+  },
+  {
+    "filename": "mutant-57.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-57.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-0.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-0.wasm",
+    "status": "Runable",
+    "ratio": 10.05341067241876,
+    "wasmtime_time": 6255010.74407959,
+    "wasmedge_time": 622177.9799804688
+  },
+  {
+    "filename": "mutant-25.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-25.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-36.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-36.wasm",
+    "status": "Runable",
+    "ratio": 10.122150424855727,
+    "wasmtime_time": 6304568.820983887,
+    "wasmedge_time": 622848.7580566406
+  },
+  {
+    "filename": "mutant-67.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-67.wasm",
+    "status": "Runable",
+    "ratio": 1.0022453785683427,
+    "wasmtime_time": 14338.362976074219,
+    "wasmedge_time": 14306.240051269531
+  },
+  {
+    "filename": "mutant-80.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-80.wasm",
+    "status": "DifferentRetCode",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-22.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-22.wasm",
+    "status": "Runable",
+    "ratio": 0.6847623318373405,
+    "wasmtime_time": 9183.2099609375,
+    "wasmedge_time": 13410.798950195312
+  },
+  {
+    "filename": "mutant-2.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-2.wasm",
+    "status": "Runable",
+    "ratio": 10.17760502794416,
+    "wasmtime_time": 6322208.991943359,
+    "wasmedge_time": 621188.2829589844
+  },
+  {
+    "filename": "mutant-33.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-33.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-68.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-68.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-74.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-74.wasm",
+    "status": "Runable",
+    "ratio": 10.052464412312538,
+    "wasmtime_time": 6263419.610961914,
+    "wasmedge_time": 623073.0449829102
+  },
+  {
+    "filename": "mutant-49.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-49.wasm",
+    "status": "Runable",
+    "ratio": 0.8897368619174849,
+    "wasmtime_time": 14250.296020507812,
+    "wasmedge_time": 16016.303955078125
+  },
+  {
+    "filename": "mutant-27.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-27.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-3.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-3.wasm",
+    "status": "Runable",
+    "ratio": 10.265529582790679,
+    "wasmtime_time": 6398136.293029785,
+    "wasmedge_time": 623264.123046875
+  },
+  {
+    "filename": "mutant-83.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-83.wasm",
+    "status": "Runable",
+    "ratio": 10.115983879168907,
+    "wasmtime_time": 6291380.745056152,
+    "wasmedge_time": 621924.75
+  },
+  {
+    "filename": "mutant-56.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-56.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-26.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-26.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-39.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-39.wasm",
+    "status": "Runable",
+    "ratio": 0.934469278631595,
+    "wasmtime_time": 13743.049011230469,
+    "wasmedge_time": 14706.795959472656
+  },
+  {
+    "filename": "mutant-30.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-30.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-31.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-31.wasm",
+    "status": "OneTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-70.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-70.wasm",
+    "status": "Runable",
+    "ratio": 1.069455170222553,
+    "wasmtime_time": 14855.56005859375,
+    "wasmedge_time": 13890.773986816406
+  },
+  {
+    "filename": "mutant-61.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-61.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-73.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-73.wasm",
+    "status": "Runable",
+    "ratio": 10.07020758494595,
+    "wasmtime_time": 6258526.192016602,
+    "wasmedge_time": 621489.29296875
+  },
+  {
+    "filename": "mutant-17.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-17.wasm",
+    "status": "Runable",
+    "ratio": 10.11551954799324,
+    "wasmtime_time": 6278064.603027344,
+    "wasmedge_time": 620636.8909912109
+  },
+  {
+    "filename": "mutant-18.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-18.wasm",
+    "status": "Runable",
+    "ratio": 10.066164586216333,
+    "wasmtime_time": 6260976.260986328,
+    "wasmedge_time": 621982.3059082031
+  },
+  {
+    "filename": "mutant-53.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-53.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-6.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-6.wasm",
+    "status": "Runable",
+    "ratio": 4.063851402872775,
+    "wasmtime_time": 6560573.512939453,
+    "wasmedge_time": 1614373.3770141602
+  },
+  {
+    "filename": "mutant-81.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-81.wasm",
+    "status": "Runable",
+    "ratio": 10.23976144891491,
+    "wasmtime_time": 6358110.002990723,
+    "wasmedge_time": 620923.6450195312
+  },
+  {
+    "filename": "mutant-37.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-37.wasm",
+    "status": "Runable",
+    "ratio": 10.072703462454351,
+    "wasmtime_time": 6271011.4240112305,
+    "wasmedge_time": 622574.8079833984
+  },
+  {
+    "filename": "mutant-1.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-1.wasm",
+    "status": "Runable",
+    "ratio": 10.158035430644864,
+    "wasmtime_time": 6318737.778991699,
+    "wasmedge_time": 622043.2899780273
+  },
+  {
+    "filename": "mutant-59.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-59.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-79.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-79.wasm",
+    "status": "Runable",
+    "ratio": 10.129364554204798,
+    "wasmtime_time": 6297868.222045898,
+    "wasmedge_time": 621743.6630249023
+  },
+  {
+    "filename": "mutant-48.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-48.wasm",
+    "status": "Runable",
+    "ratio": 0.7340313669046091,
+    "wasmtime_time": 9501.486999511719,
+    "wasmedge_time": 12944.252014160156
+  },
+  {
+    "filename": "mutant-24.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-24.wasm",
+    "status": "Runable",
+    "ratio": 9.795082217947083,
+    "wasmtime_time": 3128205.2470092773,
+    "wasmedge_time": 319364.87896728516
+  },
+  {
+    "filename": "mutant-75.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-75.wasm",
+    "status": "Runable",
+    "ratio": 1.886930893834331,
+    "wasmtime_time": 21681.52099609375,
+    "wasmedge_time": 11490.363037109375
+  },
+  {
+    "filename": "mutant-4.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-4.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-60.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-60.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-65.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-65.wasm",
+    "status": "Runable",
+    "ratio": 10.120140567408065,
+    "wasmtime_time": 6289511.977966309,
+    "wasmedge_time": 621484.6459960938
+  },
+  {
+    "filename": "mutant-13.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-13.wasm",
+    "status": "Runable",
+    "ratio": 10.058059439074288,
+    "wasmtime_time": 6251112.958984375,
+    "wasmedge_time": 621502.8850097656
+  },
+  {
+    "filename": "mutant-11.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-11.wasm",
+    "status": "Runable",
+    "ratio": 10.088502902416861,
+    "wasmtime_time": 6283192.8810424805,
+    "wasmedge_time": 622807.2630615234
+  },
+  {
+    "filename": "mutant-42.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-42.wasm",
+    "status": "Runable",
+    "ratio": 0.6271462282940762,
+    "wasmtime_time": 8676.690979003906,
+    "wasmedge_time": 13835.195983886719
+  },
+  {
+    "filename": "mutant-46.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-46.wasm",
+    "status": "Runable",
+    "ratio": 10.137957450205947,
+    "wasmtime_time": 6297773.377990723,
+    "wasmedge_time": 621207.3200073242
+  },
+  {
+    "filename": "mutant-8.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-8.wasm",
+    "status": "Runable",
+    "ratio": 4.036074780953492,
+    "wasmtime_time": 6529512.1650390625,
+    "wasmedge_time": 1617787.7069702148
+  },
+  {
+    "filename": "mutant-62.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-62.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-14.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-14.wasm",
+    "status": "Runable",
+    "ratio": 9.940962191652883,
+    "wasmtime_time": 6249855.780944824,
+    "wasmedge_time": 628697.2689819336
+  },
+  {
+    "filename": "mutant-35.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-35.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-50.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-50.wasm",
+    "status": "Runable",
+    "ratio": 1.2044222573119294,
+    "wasmtime_time": 13404.868041992188,
+    "wasmedge_time": 11129.7080078125
+  },
+  {
+    "filename": "mutant-21.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-21.wasm",
+    "status": "Runable",
+    "ratio": 10.09255580846201,
+    "wasmtime_time": 6274643.094055176,
+    "wasmedge_time": 621710.0220336914
+  },
+  {
+    "filename": "mutant-15.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-15.wasm",
+    "status": "Runable",
+    "ratio": 14.199207944578566,
+    "wasmtime_time": 6259043.818969727,
+    "wasmedge_time": 440802.3210449219
+  },
+  {
+    "filename": "mutant-38.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-38.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-51.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-51.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-76.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-76.wasm",
+    "status": "Runable",
+    "ratio": 1.0430176272202232,
+    "wasmtime_time": 14367.620971679688,
+    "wasmedge_time": 13775.050964355469
+  },
+  {
+    "filename": "mutant-7.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-7.wasm",
+    "status": "Runable",
+    "ratio": 11.017864971241774,
+    "wasmtime_time": 6289901.816040039,
+    "wasmedge_time": 570882.0930786133
+  },
+  {
+    "filename": "mutant-34.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-34.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-19.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-19.wasm",
+    "status": "Runable",
+    "ratio": 14.273027504754253,
+    "wasmtime_time": 6307553.7990112305,
+    "wasmedge_time": 441921.22497558594
+  },
+  {
+    "filename": "mutant-16.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-16.wasm",
+    "status": "Runable",
+    "ratio": 9.913036420200076,
+    "wasmtime_time": 6271887.973999023,
+    "wasmedge_time": 632690.9039916992
+  },
+  {
+    "filename": "mutant-10.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-10.wasm",
+    "status": "Runable",
+    "ratio": 10.119164443250941,
+    "wasmtime_time": 6294191.107971191,
+    "wasmedge_time": 622006.9990234375
+  },
+  {
+    "filename": "mutant-45.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-45.wasm",
+    "status": "Runable",
+    "ratio": 10.16412053788566,
+    "wasmtime_time": 6314576.211975098,
+    "wasmedge_time": 621261.4449462891
+  },
+  {
+    "filename": "mutant-32.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-32.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-12.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-12.wasm",
+    "status": "Runable",
+    "ratio": 10.034493340612563,
+    "wasmtime_time": 6255332.130981445,
+    "wasmedge_time": 623382.95703125
+  },
+  {
+    "filename": "mutant-58.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-58.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-72.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-72.wasm",
+    "status": "Runable",
+    "ratio": 10.114626490827558,
+    "wasmtime_time": 6290529.775024414,
+    "wasmedge_time": 621924.0800170898
+  },
+  {
+    "filename": "mutant-69.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-69.wasm",
+    "status": "OneTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-5.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-5.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-78.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-78.wasm",
+    "status": "Runable",
+    "ratio": 1.587351176503028,
+    "wasmtime_time": 20800.780029296875,
+    "wasmedge_time": 13104.08203125
+  },
+  {
+    "filename": "mutant-63.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-63.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-23.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-23.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-82.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-82.wasm",
+    "status": "Runable",
+    "ratio": 10.091617018010343,
+    "wasmtime_time": 6244266.684020996,
+    "wasmedge_time": 618757.7940063477
+  },
+  {
+    "filename": "mutant-40.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-40.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-9.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-9.wasm",
+    "status": "Runable",
+    "ratio": 10.174743878207865,
+    "wasmtime_time": 6297831.538024902,
+    "wasmedge_time": 618967.0829467773
+  },
+  {
+    "filename": "mutant-52.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-52.wasm",
+    "status": "Runable",
+    "ratio": 10.081062777655406,
+    "wasmtime_time": 3188298.942993164,
+    "wasmedge_time": 316266.1530151367
+  },
+  {
+    "filename": "mutant-44.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-44.wasm",
+    "status": "Runable",
+    "ratio": 9.857712234942188,
+    "wasmtime_time": 6286462.987060547,
+    "wasmedge_time": 637720.2780151367
+  },
+  {
+    "filename": "mutant-29.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-29.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-77.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-77.wasm",
+    "status": "Runable",
+    "ratio": 1.0864829441887631,
+    "wasmtime_time": 15274.629028320312,
+    "wasmedge_time": 14058.783996582031
+  },
+  {
+    "filename": "mutant-20.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-20.wasm",
+    "status": "Runable",
+    "ratio": 10.104441816391292,
+    "wasmtime_time": 6290583.638061523,
+    "wasmedge_time": 622556.2730102539
+  },
+  {
+    "filename": "mutant-41.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-41.wasm",
+    "status": "Runable",
+    "ratio": 0.8547807685701915,
+    "wasmtime_time": 9271.206970214844,
+    "wasmedge_time": 10846.298034667969
+  },
+  {
+    "filename": "mutant-71.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-71.wasm",
+    "status": "Runable",
+    "ratio": 10.093650296250367,
+    "wasmtime_time": 6280624.903991699,
+    "wasmedge_time": 622235.2389526367
+  },
+  {
+    "filename": "mutant-64.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-64.wasm",
+    "status": "Runable",
+    "ratio": 10.12668714581561,
+    "wasmtime_time": 6275316.650024414,
+    "wasmedge_time": 619681.1019897461
+  },
+  {
+    "filename": "mutant-55.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-55.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-28.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-28.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-54.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-54.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  },
+  {
+    "filename": "mutant-47.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-47.wasm",
+    "status": "Runable",
+    "ratio": 0.7654543835836116,
+    "wasmtime_time": 9149.339965820312,
+    "wasmedge_time": 11952.821960449219
+  },
+  {
+    "filename": "mutant-66.wasm",
+    "file_path": "~/performance_debug/old_issues/wasmtime#7973/mutate/mutants/mutant-66.wasm",
+    "status": "AllTimeout",
+    "ratio": 0.0,
+    "wasmtime_time": 0.0,
+    "wasmedge_time": 0.0
+  }
+]

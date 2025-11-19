@@ -1,0 +1,28 @@
+--- bad_ Runtime
++++ good_ Runtime
+@@ -1,23 +1,22 @@
+ push
+ sub
+ mov
+ mov
+ lea
+ xor
+ mov
+ movl
+ movl
+ movl
+ movl
+ movl
+ mov
+ mov
+ call
+ mov
+ cmp
+-jne
++jb
++jmp
+ add
+ pop
+ ret
+-cs
+-jmp

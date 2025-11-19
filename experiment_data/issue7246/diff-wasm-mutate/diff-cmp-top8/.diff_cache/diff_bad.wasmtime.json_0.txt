@@ -1,0 +1,33 @@
+--- bad_Runtime
++++ good_Runtime
+@@ -1,25 +1,27 @@
+ push
+ mov
+ mov
+ mov
+ cmp
+ ja
+ mov
+ mov
+ mov
+ vmovsd
+-vxorpd
+-xor
+-add
++test
++je
+ vmulsd
+ vaddsd
++mov
++add
++vaddsd
+ cmp
+ jne
+ mov
+ mov
+ mov
+ mov
+ xor
+ call
+ ud2
+ ud2

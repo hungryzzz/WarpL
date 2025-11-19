@@ -1,0 +1,71 @@
+--- bad_ Runtime
++++ good_ Runtime
+@@ -1,55 +1,67 @@
+ push
+ push
+ push
+ push
+ push
+ mov
+ mov
+ mov
+ movl
+ mov
+ movl
+ mov
+ movq
+ mov
+ movq
+ mov
+ movq
+ mov
+ movl
+ mov
+ movl
+ mov
+ movl
++mov
++mov
++movl
++callq
++mov
++callq
++mov
+ nopl
+ mov
++callq
++dec
++jne
++jmp
++xchg
+ mov
+ movl
+ mov
+ callq
+ mov
+ callq
+ mov
+-data16
++nop
+ mov
+ callq
+ dec
+ jne
+ test
+ je
+ mov
+ movl
+ movl
+ mov
+ movq
+ movq
+ mov
+ movl
+ mov
+ movl
+ movq
+ mov
+ movl
+ callq
+ callq
+ nopw

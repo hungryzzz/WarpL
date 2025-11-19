@@ -1,0 +1,13 @@
+vxorpd
+mov
+vxorpd
+nopl
+vaddsd
+add
+vaddsd
+vaddsd
+vaddsd
+jne
+push
+call
+call

@@ -1,0 +1,11 @@
+mov
+xor
+xor
+nopw
+cmp
+mov
+lea
+jne
+mov
+movl
+retq

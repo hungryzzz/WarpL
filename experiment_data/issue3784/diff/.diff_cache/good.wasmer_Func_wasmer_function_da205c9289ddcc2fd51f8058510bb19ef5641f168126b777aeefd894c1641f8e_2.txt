@@ -1,0 +1,13 @@
+push
+mov
+mov
+mov
+mov
+xor
+mov
+mov
+call
+xor
+mov
+pop
+ret

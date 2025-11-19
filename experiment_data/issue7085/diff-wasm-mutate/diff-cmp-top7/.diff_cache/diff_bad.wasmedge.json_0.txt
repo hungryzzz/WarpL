@@ -1,0 +1,21 @@
+--- bad_ Runtime
++++ good_ Runtime
+@@ -1,13 +1,15 @@
++push
++mov
+ vxorpd
+ mov
+ vxorpd
++cs
+ nopl
+ vaddsd
++mov
+ add
+ vaddsd
+-vaddsd
+-vaddsd
++movq
+ jne
+-push
+ call
+ call

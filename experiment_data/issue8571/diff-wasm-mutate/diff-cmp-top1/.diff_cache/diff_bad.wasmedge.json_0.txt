@@ -1,0 +1,33 @@
+--- bad_ Runtime
++++ good_ Runtime
+@@ -1,21 +1,28 @@
+ push
+ mov
++mov
+ xor
+-xor
+-nopl
+ mov
+ movl
+ movl
+ movl
+ movl
++movq
++movq
++cs
++xchg
++movl
++movl
++movl
++movl
+ nopl
+ cmp
+ lea
+ movq
+ jne
+ cmp
+ mov
+ lea
+ jne
+ call
+ call

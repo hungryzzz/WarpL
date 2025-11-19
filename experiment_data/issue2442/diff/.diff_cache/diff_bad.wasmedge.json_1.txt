@@ -1,0 +1,123 @@
+--- bad_Runtime
++++ good_Runtime
+@@ -1,110 +1,85 @@
+ push
+ mov
+ push
+ push
+ push
+ push
+ push
+ sub
+ mov
+ mov
+ mov
+ mov
+-jmp
+-mov
+-lea
+-mov
+-movl
+-xor
+-xor
+-mov
+-xor
+-mov
+-call
+-add
+-je
+-nopl
+-mov
+-xor
+-xor
+-mov
+-call
+-test
+-je
+-mov
+-xor
+-call
+-add
+-jne
+-mov
+-mov
+-nopl
++nop
+ lea
+ add
+ cmpb
+ jne
+ lea
+-lea
+ xor
++xor
++lea
+ mov
+ mov
+ mov
+ mov
+ mov
+ mov
+ call
+ test
+ je
+ mov
+-mov
+ xor
+ mov
++mov
+ call
+ mov
+ xor
+-mov
++xor
+ movb
+ mov
+ mov
+ mov
++mov
+ call
+ test
+ je
+ mov
+ xor
+ mov
+ mov
+ call
+ call
+ call
+ mov
+ lea
+ mov
+ lea
+ mov
+ mov
+ movl
+ movl
+-xor
+-mov
+ mov
++xor
++xor
+ mov
+ mov
+ call
+ jmp
+ mov
+ lea
+ mov
+ lea
+ mov
+ movl
+ mov
+ movl
+ xor
+-mov
++xor
+ mov
+ mov
+ call
+ call
+ call
++cs
+ nopl

@@ -1,0 +1,48 @@
+--- bad_Runtime
++++ good_Runtime
+@@ -1,38 +1,44 @@
+ push
+ mov
+ mov
+ mov
+ add
+ cmp
+ ja
+ xor
+ mov
+ mov
++xor
+ movl
+ movl
+ movl
+ movl
+ movq
+-xor
+ mov
+ xor
+ div
+ mov
+ and
++cmp
++je
++lea
++movq
++mov
++and
+ add
+ cmp
+ jne
+ lea
+ cmp
+ je
+ mov
+ mov
+ jmp
+ mov
+ mov
+ mov
+ mov
+ xor
+ call
+ ud2
+ ud2
