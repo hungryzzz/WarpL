@@ -26,13 +26,13 @@ WarpL
 
 2. Build `wasm-mutate`
 
-  - cd binaryen-mutate
-  - git init
-  - git submodule init
-  - git submodule update
-  - cmake . 
+  - `cd binaryen-mutate`
+  - `git init`
+  - `git submodule init`
+  - `git submodule update`
+  - `cmake .`
     - If this commands fails, check whether the submodules are downloaded successfully in `third_party`
-  - make -j8
+  - `make -j8`
 
   Check whether `bin/wasm-mutate --help` can run successfully.
 
@@ -41,8 +41,8 @@ WarpL
 
   - copy the whole `analysis_scripts` folder as `analysis`
   - move the bug-inducing wasm program into `analysis` folder and rename it as `case.wasm`
-  - cd `analysis`
+  - `cd analysis`
   - update the configurations in `config.ini`
-  - run `python3 run.py`
+  - `run python3 run.py`
 
   The report will be generated at `diff/index.html`
